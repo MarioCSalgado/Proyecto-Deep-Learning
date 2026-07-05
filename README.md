@@ -1,12 +1,14 @@
 # Benchmark de modelos de deep learning con pocos datos
 
-Proyecto del curso **Deep Learning** (Universidad de Concepción, 2026). Trabajo en grupo: Tomás Cárdenas, Natalia Contreras, Jocabed López, Mario Salgado y Franco Ponce.
+Proyecto del curso **Deep Learning** (Universidad de Concepción, 2026). Trabajo en grupo: Tomás Cárdenas, Natalia Contreras, Jocabed López, Mario Salgado Orellana y Franco Ponce.
 
 > **Mi aporte:** diseñé el protocolo experimental común (splits reproducibles, motor de entrenamiento, métricas y registro de resultados) y escribí el código base de los cuatro notebooks de modelos. Coordiné la ejecución de los experimentos (cada integrante corrió y ajustó el notebook de su modelo; yo me encargué de ConvNeXt-Tiny) e hice el análisis conjunto (`05_analisis_conjunto.ipynb`), que integra los resultados de los cuatro modelos y genera las figuras y tablas del póster.
 
 **¿Qué modelo y qué estrategia conviene usar cuando hay pocas imágenes etiquetadas?** Comparamos cuatro arquitecturas: una **CNN entrenada desde cero**, **ResNet18**, **DeiT-Small** (Vision Transformer) y **ConvNeXt-Tiny**. Las probamos en tres datasets de imágenes naturales (CIFAR-10, Oxford-IIIT Pet y Caltech-101) con solo **500, 1.000 y 2.000 imágenes de entrenamiento**, y medimos el efecto del **transfer learning** y del **data augmentation** (RandAugment + MixUp + CutMix) sobre accuracy, F1-macro, estabilidad y sobreajuste.
 
 En total son 4 modelos × 3 datasets × 3 tamaños × 3 semillas × 2 fases = **216 entrenamientos**.
+
+**Tecnologías:** Python, PyTorch, torchvision, timm, pandas, Matplotlib, Jupyter y Google Colab.
 
 <details>
 <summary><b>🇬🇧 English summary</b></summary>

@@ -1,6 +1,6 @@
 # Benchmark de modelos de deep learning con pocos datos
 
-Proyecto del curso **Deep Learning** (Universidad de Concepción, 2026). Trabajo en grupo: Tomás Cárdenas, Natalia Contreras, Jocabed López, Mario Salgado Orellana y Franco Ponce.
+Proyecto del curso **Deep Learning** (Universidad de Concepción, 2026). Trabajo en grupo: Tomás Cárdenas, Natalia Contreras, Jocabed López, Mario Salgado y Franco Ponce.
 
 > **Mi aporte:** diseñé el protocolo experimental común (splits reproducibles, motor de entrenamiento, métricas y registro de resultados) y escribí el código base de los cuatro notebooks de modelos. Coordiné la ejecución de los experimentos (cada integrante corrió y ajustó el notebook de su modelo; yo me encargué de ConvNeXt-Tiny) e hice el análisis conjunto (`05_analisis_conjunto.ipynb`), que integra los resultados de los cuatro modelos y genera las figuras y tablas del póster.
 
